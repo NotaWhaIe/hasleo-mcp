@@ -1,0 +1,11 @@
+*.exe
+*.png
+*.log
+*.db
+*.sqlite
+*.json
+*.xml
+*.txt
+*.bak
+__pycache__/
+.vs/
